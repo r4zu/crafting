@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: ddd-practice
+#  datasource:
+#    url: jdbc:postgresql://db:5432/postgres
+#    username:
+#    password:
